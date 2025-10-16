@@ -1,0 +1,31 @@
+<form id="registerForm">
+  <div class="loginpage">
+    <h1 class="login-heading"><b>Instructor Registration..</b></h1>
+    <h3 class="role">Verify your Gmail Account.</h3>
+    <div class="input-group">
+      <label class="username"><b>Gmail:</b></label>
+      <input type="email" name="email" placeholder="Enter Gmail" class="text" required>
+    </div>
+
+    <div class="input-group">
+      <label class="username"><b>Password:</b></label>
+      <input type="password" name="password" placeholder="Enter Password" class="text" required>
+    </div>
+
+    <div style="width: 100%; text-align: center;">
+      <button type="submit" class="submit-btn">Register</button>
+      <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </div>
+  </div>
+</form>
+
+
+<script>
+  document.getElementById("registerForm").addEventListener("submit", async (e) => {
+    e.preventDefault(); // prevent page reload
+
+    const formData = new FormData(e.target);
+    const email = formData.get("email");
+    const password = formData.get("password");
+    });
+    </script>

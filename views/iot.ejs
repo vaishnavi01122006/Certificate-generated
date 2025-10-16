@@ -1,0 +1,14 @@
+<h1><%= title %></h1>
+<div>
+  <% if (iot && iot.length > 0) { %>
+    <% iot.forEach(video => { %>
+      <div>
+        <h2><%= video.title %></h2>
+        <p><%= video.description %></p>
+        <a href="<%= video.url %>" target="_blank">Watch</a>
+      </div>
+    <% }) %>
+  <% } else { %>
+    <p>No IoT videos available.</p>
+  <% } %>
+</div>

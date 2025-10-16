@@ -1,0 +1,157 @@
+<div class="header">
+  <img src="../css/img/vaishnavi.png" alt="Vaishnavi Logo" class="company">
+  <div class="tab-menu">
+    <button class="tab-btn" onclick="scrollToHome()">HOME</button>
+     <button class="tab-btn" onclick="scrollToSuccess()">SUCCESS STORIES</button>
+    <button class="tab-btn"  onclick="scrollToEXPLOREPROGRAMS()">EXPLORE PROGRAMS</button>
+    <button class="tab-btn" onclick="scrollToContact()">CONTACT-US</button>
+    <a href="/login" class="tab-btn">REGISTER</a>
+    <a href="/instructor" class="tab-btn">INSTRUCTOR LOGIN</a>
+  </div>
+</div>
+
+<div id="home" class="carousel-banner">
+  <div class="carousel-track">
+    <img src="../css/img/ai.png" alt="AI Learning Banner" class="carousel-image">
+    <img src="../css/img/manage.png" alt="Management Banner" class="carousel-image">
+    <img src="../css/img/vr.png" alt="VR Banner" class="carousel-image">
+    <img src="../css/img/dd.png" alt="Design Development Banner" class="carousel-image">
+    <img src="../css/img/engineer.png" alt="Engineering Banner" class="carousel-image">
+    <img src="../css/img/student.png" alt="Student Learning Banner" class="carousel-image">
+  </div>
+  <h1 class="carousel-heading"><i>Learn AI. Lead Innovation.</i></h1>
+  </div>
+  <div class="head">
+  <h3 class="headings">YOUR GOALS ARE OUR GOALS</h3>
+  <h1 class="headings">Invest in yourself today. Unlock success for lifetime!!</h1>
+  <br>
+  <h2 class="head"><i>1 Millon students and alumin</i></h2>
+  <h2 class="head"><i>4.6/5 Program Ratings</i></h2>
+  <h2 class="head"><i>50% Avg hike Post Programs</i></h2>
+  <h2 class="head"><i>200+ Job oppurtunities</i></h2>
+</div>
+<br><div class="match">
+  <h1 class="matchi">ONLINE LEARNING DONE BETTER
+    <br>
+    Discover what makes our programs unique!!
+  </h1>
+  <div id="success" class="sucks">
+  <div class="image-row">
+    <img src="../css/img/instructor.png" alt="Instructor" class="companyy">
+    <img src="../css/img/industry.png" alt="Industry" class="industry">
+  </div>
+
+  <div class="instructor-container">
+  <div class="left-side">
+    <h2 class="instructor">THE BEST-IN-CLASS INSTRUCTORS</h2>
+    <h3 class="line">Renowned professors with proven track records.Interact with and learn from esteemed professors who’ve taught some of today’s greatest minds in the fields of technology, business, and beyond.</h3>
+  </div>
+  <div class="right-side">
+    <h2 class="tai">EXPERIENCED INDUSTRY MENTOR</h2>
+    <h3 class="teacher">Experienced Industry mentors.Great Learning programs go beyond theory. Our network of professional mentors guide and support you, helping you to land the job and achieve remarkable success.</h3>
+  </div>
+</div>
+</div>
+<br><br>
+
+<div class="image-two">
+    <img src="../css/img/team.png" alt="Instructor" class="team">
+    <img src="../css/img/career.png" alt="Industry" class="career">
+</div>
+
+<div class="desp">
+  <div class="left-two">
+    <h2 class="teams">THE PROJECT & TEAMWORK </h2>
+    <h3 class="description">Renowned professors with proven track records.Interact with and learn from esteemed professors who’ve taught some of today’s greatest minds in the fields of technology, business, and beyond.</h3>
+  </div>
+  <div class="right-two">
+    <h2 class="careerr">DEDICATED CAREER SUPPORT </h2>
+    <h3 class="car">Get access to job boards and experts who guide you with resumes, e-portfolios, LinkedIn reviews, and mock interviews.</h3>
+  </div>
+</div>
+</div>
+<!-- SCROLL ANIMATION SCRIPT -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const companyImage = document.querySelector('.companyy');
+    const industryImage = document.querySelector('.industry');
+    const teamImage = document.querySelector('.team');
+    const careerImage = document.querySelector('.career');
+    const teamsDesc = document.querySelector('.teams');
+    const descriptionDesc = document.querySelector('.description');
+    const careerrDesc = document.querySelector('.careerr');
+    const carDesc = document.querySelector('.car');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          companyImage.classList.add('visible');
+          teamImage.classList.add('visible');
+          careerImage.classList.add('visible');
+          teamsDesc.classList.add('visible');
+          descriptionDesc.classList.add('visible');
+          careerrDesc.classList.add('visible');
+          carDesc.classList.add('visible');
+          setTimeout(() => {
+            industryImage.classList.add('visible');
+          }, 2000);
+          observer.disconnect();
+        }
+      });
+    }, {
+      threshold: 0.2
+    });
+
+    observer.observe(companyImage);
+  });
+</script>
+
+<script>
+  function scrollToHome() {
+    const homeSection = document.getElementById("home");
+    homeSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+</script>
+
+<br><br><br><br>
+<div id="explore-programs" class="explore">
+  <h2 class="start"><b>EXPLORE OUR PROGRAMS</b></h2>
+
+  <div class="card">ARTIFICIAL INTELLIGENCE</div>
+  <div class="card">SOFTWARE ENGINEERING</div>
+  <div class="card">DATA SCIENCE</div>
+  <div class="card">CLOUD COMPUTING</div>
+  <div class="card">IOT</div>
+  <div class="card">GENERATIVE AI</div>
+  <div class="card">MANAGEMENT</div>
+</div>
+
+<script>
+  function scrollToEXPLOREPROGRAMS() {
+    const exploreSection = document.getElementById("explore-programs");
+    exploreSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+    function scrollToSuccess() {
+    const exploreSection = document.getElementById("success");
+    exploreSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+   function scrollToContact() {
+    const exploreSection = document.getElementById("contact-us");
+    exploreSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+</script>
+<br><br>
+<div id='contact-us' class="contact-us">
+<h1>Contact-Us</h1>
+<h2>Vaishnavi Parulekar</h2>
+<h3>84336976737</h3>
+<br>
+<br>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30185.718466594903!2d72.82688
+!3d18.9661184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce434601aae7%3A0xaf5feb6515b4f3d1!2
+sByculla!5e0!3m2!1sen!2sin!4v1752325831310!5m2!1sen!2sin"
+ width="1500" height="450" style="border:0;" 
+allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>

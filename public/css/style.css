@@ -1,0 +1,463 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+
+:root {
+  --black: #111;
+  --gray: #888;
+  --font-size-base: 1rem;
+  --font-size-md: 1.2rem;
+  --font-size-lg: 1.6rem;
+  --border-radius: 10px;
+}
+
+.header{
+display: flex;
+align-items: center;
+flex-direction: row;
+}
+
+.footer {
+  width: 100%;
+  height: auto;
+  padding: 10px 0;
+  color: #111;
+  text-align: center;
+  background-color: #a975ce; /* optional background */
+  font-size: 14px;
+}
+
+
+.html {
+  scroll-behavior: smooth;
+}
+
+.company{
+width: 400px;
+height: auto;
+box-shadow: rgba(134, 134, 218, 0.699) ;
+padding-top: 1px;
+}
+
+
+.tab-menu{
+  gap: 20px;
+  display: flexbox;
+  justify-content: center;
+}
+
+.tab-btn{
+  border: #888;
+  background-color: rgba(134, 134, 218, 0.699);
+  font-size: medium;
+  border-radius: 5px;
+  padding: 15px 25px;
+}
+
+.tab-btn:hover {
+    background-color: #6c05f3;
+}
+
+.carousel-banner {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  width: 280%; /* since 5 images */
+  animation: slide 5s infinite;
+}
+
+.carousel-image {
+  width: 20%;
+  object-fit: cover;
+  opacity: 0.6;
+}
+
+.carousel-heading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  color: rgb(23, 7, 68);
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+@keyframes slide {
+  0%, 10% { transform: translateX(0%); }
+  20%, 30% { transform: translateX(-20%); }
+  40%, 50% { transform: translateX(-40%); }
+  60%, 70% { transform: translateX(-60%); }
+  80%, 90% { transform: translateX(-80%); }
+  100% { transform: translateX(0%); }
+}
+.headings {
+    margin: 1px 0; 
+    text-align: center;
+    color: rgb(84, 84, 165);
+}
+
+.head{
+  /* margin:10px 0; */
+  color: #664295;
+  text-align: center;
+  box-shadow: 0 8px 60px rgba(78, 12, 232, 0.379);
+  width: 600px;
+  padding: 50px;
+  margin: 20px auto;
+  border-radius: 12px
+}
+
+.matchi{
+  color: #664295;
+  text-align: center;
+  padding: 50px;
+  width: 600px;
+  margin: 20px auto;
+}
+
+/* Image Row Layout */
+.image-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 200px;
+  margin: 20px 0;
+}
+
+/* Default state: hidden + translate from left */
+.companyy,
+.industry {
+  opacity: 0;
+  transform: translateX(-200px);
+  transition: all 1s ease-in-out;
+  border-radius: 7px;
+  height: 300px;
+  box-shadow: 0 4px 20px violet;
+}
+
+/* Individual widths */
+.companyy {
+  width: 400px;
+}
+
+.industry {
+  width: 450px;
+}
+
+/* When visible */
+.companyy.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.industry.visible {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 2s; 
+}
+
+.instructor-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 100px; /* space on left and right */
+  align-items: flex-start;
+}
+
+.left-side, .right-side {
+  width: 55%;
+}
+
+.instructor, .line, .tai, .teacher {
+  font-weight: bold; /* fixed: font-weight uses keywords/numbers like 400, 700 */
+  margin: 7px 40px 10px 35px;
+  color: #664295;
+}
+
+.image-two{
+   display: flex;
+  justify-content: center; /* Center the images horizontally */
+  align-items: center;     /* Align images vertically */
+  gap: 200px;               /* Space between the images */
+  margin: 20px 0;
+}
+
+
+/* Default state: hidden + translate from left */
+.team,
+.career {
+  opacity: 0;
+  transform: translateX(-200px);
+  transition: all 1s ease-in-out;
+  border-radius: 7px;
+  height: 300px;
+  box-shadow: 0 4px 20px violet;
+}
+
+/* Individual widths */
+.team {
+  width: 400px;
+}
+
+.career {
+  width: 570px;
+}
+
+/* When visible */
+.team.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.career.visible {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 2s; 
+}
+
+
+.desp{
+   display: flex;
+  justify-content: space-between;
+  padding: 0 100px; /* space on left and right */
+  align-items: flex-start;
+}
+
+.left-two, .right-two {
+  width: 55%;
+}
+
+.teams,.description,.careerr,.car{
+   font-weight: bold; /* fixed: font-weight uses keywords/numbers like 400, 700 */
+  margin: 7px 40px 10px 35px;
+  color: #664295;
+  opacity: 0;
+  transform: translateX(-200px);
+  transition: all 1s ease-in-out;
+}
+
+
+.teams.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.description.visible {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 2s; 
+}
+
+.careerr.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.car.visible {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 2s; 
+}
+
+.explore{
+  text-align: center;
+  color: #664295;
+  padding: 50px;
+  margin: 20px auto;
+  border-radius: 12px
+}
+
+
+.card {
+  background-color: #fff;
+  margin: 15px auto;
+  padding: 20px 30px;
+  width: 300px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #412467;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(153, 7, 231, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.contact-us{
+  color: #412467;
+  text-align: center;
+}
+
+    ::-webkit-scrollbar {
+      width: 12px; /* Adjust the width as needed */
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #9126b8; /* Color of the thumb */
+      border-radius: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #ed44b5; /* Color of the track */
+      border-radius: 7px;
+    }
+    
+.loginpage {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.login-heading {
+  width: 100%;
+  text-align: center;
+  color: #412467;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.username {
+  font-size: 18px;
+  color: #412467;
+}
+
+.text {
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.sendOtpBtn {
+  padding: 10px 20px;
+  background-color: #412467;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+.role{
+  text-align: left;
+  color: #ae0adf;
+  padding: 40px ;
+  font-size: 25px;
+  padding-left: 0px;
+  cursor: pointer;
+  position: absolute;
+  margin-left: 0px;
+}
+
+.otp-heading{
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  color: #412467;
+}
+
+
+.input-groupp {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.enterotp{
+  border-radius: 8px;
+  padding: 8px;
+  position: absolute;
+  font-size: 16px;
+  margin-left: 650px;
+}
+
+
+.verifyOtpBtn{
+  margin-top: 20px;
+  padding: 10px 30px;
+  background-color: #412467;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.submit-btn{
+  margin-top: 20px;
+  padding: 10px 30px;
+  background-color: #412467;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+
+.dashpage {
+  text-align: center; /* centers the label */
+}
+
+.course-buttons {
+  display: flex;
+  flex-wrap: wrap;       /* allows wrapping if many buttons */
+  justify-content: center; /* centers buttons horizontally */
+  gap: 20px;             /* spacing between buttons */
+  margin-top: 20px;
+}
+
+.course-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.course-btn img {
+  width: 250px;     
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.course-btn span {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.courses {
+  display: block;         /* ensures it's treated like a block element */
+  text-align: center;     /* centers text inside */
+  font-size: 40px;
+  font-weight: bold;
+  color: #412467;
+  margin: 20px 0;         /* adds top/bottom spacing */
+}
+
+
